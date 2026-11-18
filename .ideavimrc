@@ -163,10 +163,10 @@ noremap g{ [{
 noremap g} ]}
 
 " Edit from cursor to start/end of parenthesized block
-onoremap ) ])
 onoremap ( [(
-onoremap } ]}
+onoremap ) ])
 onoremap { [{
+onoremap } ]}
 
 " Create lines
 nnoremap go o<Esc>$
