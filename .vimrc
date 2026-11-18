@@ -105,10 +105,6 @@ map ů %
 nnoremap ú @@
 noremap , +
 
-noremap § `
-noremap §§ ``
-nnoremap m§ m
-
 sunmap ů
 sunmap §
 
@@ -196,6 +192,16 @@ nnoremap <Esc> :nohlsearch<Return><Esc>
 
 " Prevent deleting whitespace on empty lines when exiting Normal mode
 inoremap <silent> <Esc> <C-O>:stopinsert<CR>
+
+" Bookmarks
+nnoremap § mm
+xnoremap § mm
+
+nnoremap gb `m
+xnoremap gb `m
+
+nnoremap ¨ `m
+xnoremap ¨ `m
 
 " Completion
 inoremap <C-Space> <C-n>

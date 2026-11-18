@@ -131,10 +131,6 @@ map ů %
 nnoremap ú @@
 noremap , +
 
-noremap § `
-noremap §§ ``
-nnoremap m§ m
-
 " Enter visual block mode
 map <A-v> <C-v>
 
@@ -298,6 +294,13 @@ map <C-w><C-w>o <Action>(CloseAllEditorsButActive)
 map \\ <C-w>
 map \\\\ <C-w><C-w>
 
+" Bookmarks
+noremap § mm
+noremap gb `m
+noremap ¨ `m
+
+noremap mb m
+
 " Rebind repurposed commands
 noremap g] ]
 noremap g[ [
@@ -317,8 +320,6 @@ vmap <C-Enter> <Action>(Console.Jdbc.Execute)
 vmap <D-Enter> <Action>(Console.Jdbc.Execute)
 
 " Repurpose 'g' for navigation (VimJumpToSource requires a custom version of IdeaVIM)
-map gb <Action>(GotoNextBookmark)
-map gB <Action>(GotoPreviousBookmark)
 map gD <Action>(GotoTypeDeclaration)
 map ge <Action>(VcsShowNextChangeMarker)
 map gE <Action>(VcsShowPrevChangeMarker)
