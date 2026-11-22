@@ -319,11 +319,11 @@ nmap <D-Enter> <Action>(Console.Jdbc.Execute)
 vmap <C-Enter> <Action>(Console.Jdbc.Execute)
 vmap <D-Enter> <Action>(Console.Jdbc.Execute)
 
-" Repurpose 'g' for navigation (VimJumpToSource requires a custom version of IdeaVIM)
+" Repurpose 'g' for navigation
 map gD <Action>(GotoTypeDeclaration)
 map ge <Action>(VcsShowNextChangeMarker)
 map gE <Action>(VcsShowPrevChangeMarker)
-map gf <Action>(VimJumpToSource)<Action>(HideActiveWindow)
+map gf <Action>(Diff.OpenInEditor)<Action>(HideActiveWindow)
 map gi <Action>(GotoImplementation)
 map gr <Action>(GotoRelated)
 map gs <Action>(GotoSuperMethod)
