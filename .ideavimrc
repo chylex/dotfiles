@@ -1,4 +1,4 @@
-" Some of these mapping require a custom build of IdeaVIM: https://github.com/chylex/IntelliJ-IdeaVim
+" Some of these mappings require a custom build of IdeaVIM: https://github.com/chylex/IntelliJ-IdeaVim
 " One of the changes is that 'map' ignores Select mode to keep mappings simpler.
 
 set clipboard-=ideaput
@@ -373,8 +373,7 @@ map me <Action>(Move)
 map mf <Action>(IntroduceField)
 map mg <Action>(Generate)
 map mi <Action>(Inline)
-map mm <Action>(ExtractMethod)
-map mM <Action>(ExtractFunction)
+map <expr> mm getfiletype() ==? 'kotlin' ? '<Action>(ExtractFunction)' : '<Action>(ExtractMethod)'
 map mn <Action>(RenameElement)
 map mo <Action>(OverrideMethods)
 map mp <Action>(IntroduceParameter)
