@@ -102,11 +102,10 @@ map é 0
 
 " Move some commands closer on Czech keyboard layout
 map ů %
+sunmap ů
+
 nnoremap ú @@
 noremap , +
-
-sunmap ů
-sunmap §
 
 " Enter visual block mode
 noremap <M-v> <C-v>
