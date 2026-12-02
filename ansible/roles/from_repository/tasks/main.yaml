@@ -14,7 +14,7 @@
       slurp:
         src: ~/.dotfiles/.bashrc
       register: bashrc
-
+    
     - name: Update .bashrc file
       blockinfile:
         block: "{{ bashrc.content | b64decode }}"
@@ -31,15 +31,14 @@
         src: ~/.dotfiles/.vimrc
         dest: ~/.vimrc
         mode: "600"
-
+    
     - name: Update .vim folder
       copy:
         remote_src: true
         src: ~/.dotfiles/.vim
         dest: ~/
-        mode: "600"
-        directory_mode: "700"
-
+        mode: "700"
+    
     - name: Update .tmux.conf file
       copy:
         remote_src: true
