@@ -210,19 +210,21 @@ inoremap <expr> <Esc> pumvisible() ? '<C-e>' : '<Esc>'
 inoremap <expr> <Enter> pumvisible() ? '<C-y>' : '<Enter>'
 
 " Use Ctrl for selection and clipboard
-nnoremap <C-a> ggVG
-xnoremap <C-a> ggoG
+if !has("mac")
+  nnoremap <C-a> ggVG
+  xnoremap <C-a> ggoG
 
-xnoremap <C-c> "+y
-xnoremap <C-x> "+x
+  xnoremap <C-c> "+y
+  xnoremap <C-x> "+x
 
-noremap <C-v> "+gP
-inoremap <C-v> <C-o>:set paste<CR><C-r>+<C-o>:set nopaste<CR>
-cnoremap <C-v> <C-r>+
+  noremap <C-v> "+gP
+  inoremap <C-v> <C-o>:set paste<CR><C-r>+<C-o>:set nopaste<CR>
+  cnoremap <C-v> <C-r>+
 
-nnoremap <C-s> :w<CR>
-xnoremap <C-s> :<C-U>w<CR>gv
-inoremap <C-s> <C-o>:w<CR>
+  nnoremap <C-s> :w<CR>
+  xnoremap <C-s> :<C-U>w<CR>gv
+  inoremap <C-s> <C-o>:w<CR>
+endif
 
 " Update search register when using f/t
 function FindChar(action, reverse, search_affix)
