@@ -64,6 +64,11 @@ endif
 
 highlight SpecialKey ctermfg=8 guifg=#584f46
 
+" Cursor shape
+if !has("gui_running")
+  autocmd VimEnter * silent !echo -ne "\e[2 q"
+endif
+
 " Windows GUI
 if has("win32") && has("gui_running")
   autocmd GUIEnter * simalt ~x " Maximize window

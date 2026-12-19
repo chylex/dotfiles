@@ -1,6 +1,12 @@
 if [[ $- = *i* ]]; then
-  bind "set completion-ignore-case on"
-  bind "set show-all-if-ambiguous on"
+  bind 'set editing-mode vi'
+  bind 'set show-mode-in-prompt on'
+  bind 'set keyseq-timeout 50'
+  bind 'set vi-ins-mode-string "\1\e[6 q\2"'
+  bind 'set vi-cmd-mode-string "\1\e[2 q\2"'
+
+  bind 'set completion-ignore-case on'
+  bind 'set show-all-if-ambiguous on'
 
   bind '"\e[A": history-search-backward'
   bind '"\e[B": history-search-forward'
@@ -63,7 +69,7 @@ function convflac() {(
 export EDITOR=vim
 
 if [ -x /usr/bin/tput ] && tput setaf 1 >&/dev/null; then
-  PS1='${debian_chroot:+($debian_chroot)}\[\033[01;32m\]\u@\h \[\033[01;33m\]\w \[\033[01;35m\]\$ \[\033[00m\]'
+  PS1='${debian_chroot:+($debian_chroot)}\[\e[01;32m\]\u@\h \[\e[01;33m\]\w \[\e[01;35m\]\$ \[\e[00m\]'
 else
   PS1='${debian_chroot:+($debian_chroot)}\u@\h:\w\$ '
 fi
