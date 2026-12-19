@@ -66,7 +66,10 @@ highlight SpecialKey ctermfg=8 guifg=#584f46
 
 " Cursor shape
 if !has("gui_running")
-  autocmd VimEnter * silent !echo -ne "\e[2 q"
+  let &t_EI = "\e[1 q"
+  let &t_SI = "\e[5 q"
+  let &t_SR = "\e[3 q"
+  autocmd VimEnter * silent !echo -ne "\e[1 q"
 endif
 
 " Windows GUI
